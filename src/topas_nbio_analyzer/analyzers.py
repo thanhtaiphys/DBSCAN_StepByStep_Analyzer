@@ -3,10 +3,11 @@
 Scientific Integrity Notes:
 - Preserves exact legacy totals (Single/Double/Complex strand breaks, DSB/SSB breakdown
   counts and percentages, SSB/DSB ratio) to machine precision (< 1e-12).
-- Adds physically rigorous intensive yields (`Mean_DSB_per_Gy_Gbp`, `SD_DSB_per_Gy_Gbp`,
-  `DoseWeighted_DSB_per_Gy_Gbp`) alongside the legacy summed columns (`Legacy_Sum_DSB/Gy/Gbp`),
-  preventing silent alteration while correcting the extensive-vs-intensive aggregation ambiguity.
-- Extracts weighted cluster statistics (`Weighted_Mean_Cluster_Size`, `Max_Cluster_Size`)
+- Adds physically rigorous intensive yields (`DSB/Gy/Gbp_Mean`, `DSB/Gy/Gbp_DoseWeighted`,
+  `SSB/Gy/Gbp_Mean`, `SSB/Gy/Gbp_DoseWeighted`) alongside the legacy summed columns
+  (`DSB/Gy/Gbp_LegacySum`, `SSB/Gy/Gbp_LegacySum`), preventing silent alteration while
+  correcting the extensive-vs-intensive aggregation ambiguity.
+- Extracts weighted cluster statistics (`Weighted Mean Cluster Size`, `Max Cluster Size`)
   from DBSCAN phase-space columns previously discarded.
 """
 

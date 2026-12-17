@@ -23,4 +23,4 @@ This audit record documents the scientific, compatibility, and hygiene improveme
 - **Pandas ≥ 2.2 / 3.0:** Replaced deprecated/removed `delim_whitespace=True` with `sep=r"\s+"`.
 - **GUI Decoupling:** Removed top-level `root = Tk(); root.mainloop()` execution on import so analytics run cleanly in headless batch CLI, notebooks, and CI.
 - **Excel Safety & Clean Metadata:** Fixed worksheet name collisions and forbidden characters (`<= 31` chars sanitized uniquely), separated generated charts from raw `.phsp` folders, and set clean workbook/PNG author metadata (`Thanh Tai Duong`, empty description).
-- **Local Path Hygiene:** Removed 4 redundant/overlapping prototype notebooks that contained saved local Windows/WSL paths (`C:\Users\tduong\...`, `//wsl$/Ubuntu-20.04/...`) — preserved safely in Git history on `backup/original-pre-vmpri-2026-12-17`.
+- **Local Path Hygiene:** Removed 3 overlapping prototype notebooks and 1 legacy monolithic GUI script (the archived notebooks contained saved local Windows user-profile and WSL network output paths) — preserved safely in Git history on `backup/original-pre-vmpri-2026-12-17`.
