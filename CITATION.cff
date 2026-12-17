@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this TOPAS-nBio DBSCAN and Step-by-Step DNA damage analyzer in your research, please cite it using the metadata below."
+type: software
+title: "DBSCAN_StepByStep_Analyzer (topas-nbio-analyzer): TOPAS-nBio DNA Damage Phase-Space Analyzer (DBSCAN & Step-by-Step)"
+version: "2.0.0"
+date-released: "2026-12-17"
+license: MIT
+repository-code: "https://github.com/thanhtaiphys/DBSCAN_StepByStep_Analyzer"
+url: "https://thanhtaiduong.com/rpt-multiscale/"
+authors:
+  - family-names: Duong
+    given-names: Thanh-Tai
+    orcid: "https://orcid.org/0000-0001-7276-8105"
+    affiliation: "Abben Cancer Center, Spencer Hospital (Jaeger Corporation), Iowa, USA; Department of Medical Physics, Nguyen Tat Thanh University, Ho Chi Minh City, Vietnam"
+    email: "dttai@ntt.edu.vn"
+keywords:
+  - topas-nbio
+  - dbscan
+  - microdosimetry
+  - dna-damage
+  - radiobiology
+  - radiotheranostics
+  - monte-carlo
+  - medical-physics
+  - python
