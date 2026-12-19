@@ -1,5 +1,7 @@
 # DBSCAN_StepByStep_Analyzer (`topas-nbio-analyzer`) — TOPAS-nBio DNA Damage Phase-Space Analyzer
 
+[![PyPI](https://img.shields.io/pypi/v/topas-nbio-analyzer.svg)](https://pypi.org/project/topas-nbio-analyzer/)
+[![CI](https://github.com/thanhtaiphys/DBSCAN_StepByStep_Analyzer/actions/workflows/ci.yml/badge.svg)](https://github.com/thanhtaiphys/DBSCAN_StepByStep_Analyzer/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776AB)](pyproject.toml)
 [![TOPAS-nBio Microdosimetry](https://img.shields.io/badge/TOPAS--nBio-DBSCAN%20%26%20Step--by--Step-0A66C2)](https://thanhtaiduong.com/rpt-multiscale/)
@@ -43,6 +45,14 @@ DBSCAN_StepByStep_Analyzer/
 ---
 
 ## Installation
+
+Install directly from [PyPI](https://pypi.org/project/topas-nbio-analyzer/):
+
+```bash
+pip install topas-nbio-analyzer
+```
+
+Or install from source for development:
 
 ```bash
 git clone https://github.com/thanhtaiphys/DBSCAN_StepByStep_Analyzer.git
