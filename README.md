@@ -1,6 +1,7 @@
 # DBSCAN_StepByStep_Analyzer (`topas-nbio-analyzer`) — TOPAS-nBio DNA Damage Phase-Space Analyzer
 
 [![PyPI](https://img.shields.io/pypi/v/topas-nbio-analyzer.svg)](https://pypi.org/project/topas-nbio-analyzer/)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/thanhtaiphys/DBSCAN_StepByStep_Analyzer/blob/main/notebooks/quickstart_colab.ipynb)
 [![CI](https://github.com/thanhtaiphys/DBSCAN_StepByStep_Analyzer/actions/workflows/ci.yml/badge.svg)](https://github.com/thanhtaiphys/DBSCAN_StepByStep_Analyzer/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776AB)](pyproject.toml)
